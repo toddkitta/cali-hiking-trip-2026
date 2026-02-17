@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>California Hiking Trip 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Satisfy&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sand: #E8DCC8;
+    --sand-light: #F5F0E6;
+    --sand-dark: #C4B59A;
+    --terracotta: #C1574F;
+    --terracotta-dark: #9B3F38;
+    --forest: #2D5A3D;
+    --forest-dark: #1A3A25;
+    --night: #1A1A2E;
+    --night-light: #2A2A4E;
+    --gold: #D4A853;
+    --gold-light: #E8C878;
+    --cream: #FDF8F0;
+    --stone: #8B8174;
+    --sky: #7BAFD4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--night);
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: linear-gradient(165deg, var(--terracotta) 0%, var(--terracotta-dark) 25%, var(--night) 60%, var(--forest-dark) 100%);
+    overflow: hidden;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 20% 80%, rgba(212,168,83,0.15) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 40% at 80% 20%, rgba(123,175,212,0.1) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero-stars {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes twinkle {
+    0% { opacity: 0.2; transform: scale(1); }
+    100% { opacity: 1; transform: scale(1.5); }
+  }
+
+  .hero-mountains {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    pointer-events: none;
+  }
+
+  .mountain {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+  }
+
+  .mountain-1 {
+    left: -5%;
+    border-width: 0 250px 320px 300px;
+    border-color: transparent transparent rgba(26,26,46,0.6) transparent;
+  }
+
+  .mountain-2 {
+    left: 15%;
+    border-width: 0 300px 400px 350px;
+    border-color: transparent transparent rgba(26,26,46,0.4) transparent;
+  }
+
+  .mountain-3 {
+    right: -5%;
+    border-width: 0 350px 350px 280px;
+    border-color: transparent transparent rgba(26,26,46,0.5) transparent;
+  }
+
+  .mountain-4 {
+    right: 20%;
+    border-width: 0 200px 280px 250px;
+    border-color: transparent transparent rgba(26,26,46,0.35) transparent;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1.2s ease-out;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border: 1px solid rgba(212,168,83,0.5);
+    border-radius: 50px;
+    color: var(--gold-light);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    animation: fadeUp 1.2s ease-out 0.2s both;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 8vw, 7rem);
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    animation: fadeUp 1.2s ease-out 0.3s both;
+  }
+
+  .hero h1 span {
+    display: block;
+    font-family: 'Satisfy', cursive;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 400;
+    color: var(--gold-light);
+    margin-top: 0.2em;
+    animation: fadeUp 1.2s ease-out 0.5s both;
+  }
+
+  .hero-date {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 2px;
+    margin-top: 1.5rem;
+    font-weight: 300;
+    animation: fadeUp 1.2s ease-out 0.6s both;
+  }
+
+  .hero-travelers {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    animation: fadeUp 1.2s ease-out 0.8s both;
+  }
+
+  .traveler-chip {
+    padding: 0.5rem 1.2rem;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50px;
+    color: rgba(255,255,255,0.9);
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  .scroll-hint svg {
+    width: 24px;
+    height: 24px;
+    stroke: rgba(255,255,255,0.4);
+    fill: none;
+    stroke-width: 2;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(10px); }
+  }
+
+  /* ===== FLIGHTS ===== */
+  .flights-section {
+    background: var(--night);
+    padding: 5rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .flights-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(123,175,212,0.08) 0%, transparent 60%);
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+    margin-bottom: 3rem;
+    font-weight: 700;
+  }
+
+  .flights-section .section-title { color: white; }
+
+  .flights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .flight-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 2rem;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+  }
+
+  .flight-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212,168,83,0.3);
+  }
+
+  .flight-direction {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+  }
+
+  .flight-route {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .flight-city {
+    text-align: center;
+    flex: 1;
+  }
+
+  .flight-code {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: white;
+    line-height: 1;
+  }
+
+  .flight-city-name {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    margin-top: 0.3rem;
+  }
+
+  .flight-time {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    margin-top: 0.3rem;
+  }
+
+  .flight-line {
+    flex: 0 0 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .flight-line::before {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .flight-line svg {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    fill: var(--gold);
+  }
+
+  .flight-meta {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .flight-meta-item {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .flight-meta-item strong {
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+
+  /* ===== ITINERARY ===== */
+  .itinerary-section {
+    padding: 6rem 2rem;
+    background: var(--cream);
+    position: relative;
+  }
+
+  .itinerary-section .section-title {
+    color: var(--night);
+  }
+
+  .timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 28px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(
+      to bottom,
+      var(--terracotta),
+      var(--gold),
+      var(--forest),
+      var(--sky),
+      var(--terracotta),
+      var(--gold)
+    );
+    border-radius: 2px;
+  }
+
+  .day-card {
+    position: relative;
+    padding-left: 76px;
+    margin-bottom: 2.5rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideIn 0.6s ease-out forwards;
+  }
+
+  .day-card:nth-child(1) { animation-delay: 0.1s; }
+  .day-card:nth-child(2) { animation-delay: 0.15s; }
+  .day-card:nth-child(3) { animation-delay: 0.2s; }
+  .day-card:nth-child(4) { animation-delay: 0.25s; }
+  .day-card:nth-child(5) { animation-delay: 0.3s; }
+  .day-card:nth-child(6) { animation-delay: 0.35s; }
+  .day-card:nth-child(7) { animation-delay: 0.4s; }
+  .day-card:nth-child(8) { animation-delay: 0.45s; }
+  .day-card:nth-child(9) { animation-delay: 0.5s; }
+  .day-card:nth-child(10) { animation-delay: 0.55s; }
+
+  @keyframes slideIn {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .day-dot {
+    position: absolute;
+    left: 17px;
+    top: 0.5rem;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 3px solid var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+  }
+
+  .day-dot-inner {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: white;
+  }
+
+  .day-card:nth-child(1) .day-dot,
+  .day-card:nth-child(2) .day-dot { background: var(--terracotta); }
+  .day-card:nth-child(3) .day-dot { background: var(--gold); }
+  .day-card:nth-child(4) .day-dot,
+  .day-card:nth-child(5) .day-dot { background: var(--forest); }
+  .day-card:nth-child(6) .day-dot { background: var(--sky); }
+  .day-card:nth-child(7) .day-dot { background: var(--terracotta); }
+  .day-card:nth-child(8) .day-dot,
+  .day-card:nth-child(9) .day-dot { background: var(--gold); }
+  .day-card:nth-child(10) .day-dot { background: var(--night); }
+
+  .day-inner {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem 1.8rem;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.04), 0 0 0 1px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .day-inner:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04);
+  }
+
+  .day-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .day-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--stone);
+    white-space: nowrap;
+  }
+
+  .day-date {
+    font-size: 0.75rem;
+    color: var(--stone);
+    font-weight: 400;
+  }
+
+  .day-location {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--night);
+    margin-bottom: 0.6rem;
+    line-height: 1.3;
+  }
+
+  .day-description {
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #5A5550;
+  }
+
+  .day-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+  }
+
+  .highlight-tag {
+    padding: 0.25rem 0.7rem;
+    border-radius: 50px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+
+  .tag-hike { background: rgba(45,90,61,0.1); color: var(--forest); }
+  .tag-scenic { background: rgba(212,168,83,0.15); color: #9A7C2E; }
+  .tag-history { background: rgba(193,87,79,0.1); color: var(--terracotta); }
+  .tag-drive { background: rgba(123,175,212,0.15); color: #4A7FA0; }
+  .tag-flex { background: rgba(139,129,116,0.15); color: var(--stone); }
+  .tag-stars { background: rgba(26,26,46,0.1); color: var(--night); }
+
+  .day-lodging {
+    margin-top: 0.8rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--stone);
+  }
+
+  .lodging-icon {
+    width: 16px;
+    height: 16px;
+    opacity: 0.6;
+  }
+
+  /* ===== LODGING SECTION ===== */
+  .lodging-section {
+    background: var(--sand-light);
+    padding: 5rem 2rem;
+    position: relative;
+  }
+
+  .lodging-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--sand-dark), transparent);
+  }
+
+  .lodging-section .section-title {
+    color: var(--night);
+  }
+
+  .lodging-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .lodging-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+    border: 1px solid rgba(0,0,0,0.04);
+    transition: transform 0.3s ease;
+  }
+
+  .lodging-card:hover {
+    transform: translateY(-3px);
+  }
+
+  .lodging-dates {
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .lodging-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--night);
+    margin-bottom: 0.3rem;
+  }
+
+  .lodging-location {
+    font-size: 0.82rem;
+    color: var(--stone);
+  }
+
+  .lodging-nights {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.2rem 0.6rem;
+    background: var(--sand-light);
+    border-radius: 50px;
+    font-size: 0.72rem;
+    color: var(--stone);
+    font-weight: 500;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    background: var(--night);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 3rem 2rem;
+    font-size: 0.8rem;
+  }
+
+  .footer-emoji {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .footer p {
+    font-family: 'Satisfy', cursive;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 600px) {
+    .flights-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+      left: 18px;
+    }
+
+    .day-card {
+      padding-left: 56px;
+    }
+
+    .day-dot {
+      left: 7px;
+      width: 22px;
+      height: 22px;
+    }
+
+    .day-inner {
+      padding: 1.2rem 1.3rem;
+    }
+
+    .flight-code {
+      font-size: 1.8rem;
+    }
+
+    .lodging-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ===== GRAIN OVERLAY ===== */
+  .grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 200px;
+  }
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-stars" id="stars"></div>
+  <div class="hero-mountains">
+    <div class="mountain mountain-1"></div>
+    <div class="mountain mountain-2"></div>
+    <div class="mountain mountain-3"></div>
+    <div class="mountain mountain-4"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">10 Days · 4 National Parks · 1 Epic Road Trip</div>
+    <h1>
+      California
+      <span>Hiking Trip</span>
+    </h1>
+    <div class="hero-date">March 12 – 21, 2026</div>
+    <div class="hero-travelers">
+      <div class="traveler-chip">🧭 Roman</div>
+      <div class="traveler-chip">🏔️ Todd</div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+</section>
+
+<!-- ===== FLIGHTS ===== -->
+<section class="flights-section">
+  <div class="section-label">Getting There & Back</div>
+  <div class="section-title" style="color: white;">Flights</div>
+  <div class="flights-grid">
+    <!-- Outbound -->
+    <div class="flight-card">
+      <div class="flight-direction">Outbound · Thu, Mar 12</div>
+      <div class="flight-route">
+        <div class="flight-city">
+          <div class="flight-code">STL</div>
+          <div class="flight-city-name">St. Louis</div>
+          <div class="flight-time">7:05 AM</div>
+        </div>
+        <div class="flight-line">
+          <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+        </div>
+        <div class="flight-city">
+          <div class="flight-code">LAS</div>
+          <div class="flight-city-name">Las Vegas</div>
+          <div class="flight-time">8:45 AM</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        <div class="flight-meta-item"><strong>WN4602</strong>Southwest</div>
+        <div class="flight-meta-item"><strong>3h 40m</strong>Duration</div>
+        <div class="flight-meta-item"><strong>737-800</strong>Aircraft</div>
+        <div class="flight-meta-item"><strong>14C & 14D</strong>Seats</div>
+      </div>
+    </div>
+    <!-- Return -->
+    <div class="flight-card">
+      <div class="flight-direction">Return · Sat, Mar 21</div>
+      <div class="flight-route">
+        <div class="flight-city">
+          <div class="flight-code">LAS</div>
+          <div class="flight-city-name">Las Vegas</div>
+          <div class="flight-time">6:35 AM</div>
+        </div>
+        <div class="flight-line">
+          <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+        </div>
+        <div class="flight-city">
+          <div class="flight-code">STL</div>
+          <div class="flight-city-name">St. Louis</div>
+          <div class="flight-time">11:40 AM</div>
+        </div>
+      </div>
+      <div class="flight-meta">
+        <div class="flight-meta-item"><strong>WN334</strong>Southwest</div>
+        <div class="flight-meta-item"><strong>3h 5m</strong>Duration</div>
+        <div class="flight-meta-item"><strong>737-700</strong>Aircraft</div>
+        <div class="flight-meta-item"><strong>3F & 4A</strong>Seats</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ITINERARY ===== -->
+<section class="itinerary-section">
+  <div class="section-label">Day by Day</div>
+  <div class="section-title">The Adventure</div>
+  <div class="timeline">
+
+    <!-- Day 1 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 1</span>
+          <span class="day-date">Thu, March 12</span>
+        </div>
+        <div class="day-location">Death Valley</div>
+        <div class="day-description">
+          Fly into Vegas, pick up the rental car, and drive to Death Valley. Explore Rhyolite Ghost Town — an abandoned gold rush town frozen in time — and catch the sunset at Zabriskie Point.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-drive">Drive Day</span>
+          <span class="highlight-tag tag-scenic">Sunset</span>
+          <span class="highlight-tag tag-history">Ghost Town</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          El Portal Motel, Beatty
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 2</span>
+          <span class="day-date">Fri, March 13</span>
+        </div>
+        <div class="day-location">Death Valley</div>
+        <div class="day-description">
+          Full day hiking the park. Golden Canyon to Red Cathedral, Mosaic Canyon, Badwater Basin — the lowest point in North America at −282 ft — and Artist's Drive for surreal colorful rock formations.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-hike">Hiking</span>
+          <span class="highlight-tag tag-scenic">Badwater Basin</span>
+          <span class="highlight-tag tag-scenic">Artist's Drive</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          El Portal Motel, Beatty
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 3</span>
+          <span class="day-date">Sat, March 14</span>
+        </div>
+        <div class="day-location">Alabama Hills & Lone Pine</div>
+        <div class="day-description">
+          Morning at the Mesquite Flat Sand Dunes. Then on to Alabama Hills — massive boulders with Mt. Whitney as the backdrop. Mobius Arch hike, Movie Road (400+ films shot here), and boulder scrambling all afternoon.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-hike">Hiking</span>
+          <span class="highlight-tag tag-scenic">Sand Dunes</span>
+          <span class="highlight-tag tag-history">Movie Road</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Best Western, Lone Pine
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 4</span>
+          <span class="day-date">Sun, March 15</span>
+        </div>
+        <div class="day-location">Manzanar → Sequoia</div>
+        <div class="day-description">
+          Visit Manzanar National Historic Site — the WWII Japanese American internment camp — then drive south to the Sequoia National Park gateway. A day of reflection and transition.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-history">Historic Site</span>
+          <span class="highlight-tag tag-drive">Drive Day</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Wuksachi Lodge, Sequoia
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 5</span>
+          <span class="day-date">Mon, March 16</span>
+        </div>
+        <div class="day-location">Sequoia & Kings Canyon</div>
+        <div class="day-description">
+          The bucket-list day. General Sherman Tree — the largest tree on Earth — Congress Trail through ancient sequoia groves, Big Trees Trail, and possibly Moro Rock for panoramic views of the Great Western Divide.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-hike">Hiking</span>
+          <span class="highlight-tag tag-scenic">General Sherman</span>
+          <span class="highlight-tag tag-scenic">Moro Rock</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Wuksachi Lodge, Sequoia
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 6</span>
+          <span class="day-date">Tue, March 17</span>
+        </div>
+        <div class="day-location">Sequoia → Joshua Tree</div>
+        <div class="day-description">
+          Morning hike to Tokopah Falls — a stunning 1,200 ft waterfall in a granite canyon — then hit the road and head to the desert.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-hike">Tokopah Falls</span>
+          <span class="highlight-tag tag-drive">Drive Day</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Mojave Sands, Joshua Tree
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 7 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 7</span>
+          <span class="day-date">Wed, March 18</span>
+        </div>
+        <div class="day-location">Joshua Tree</div>
+        <div class="day-description">
+          Ryan Mountain summit hike for 360° desert views, Hidden Valley, Cholla Cactus Garden, 49 Palms Oasis — a hidden palm oasis in the desert — and stargazing in one of the best dark sky parks in the country.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-hike">Summit Hike</span>
+          <span class="highlight-tag tag-scenic">Cholla Garden</span>
+          <span class="highlight-tag tag-stars">Stargazing</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Mojave Sands, Joshua Tree
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 8 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 8</span>
+          <span class="day-date">Thu, March 19</span>
+        </div>
+        <div class="day-location">Joshua Tree → Vegas</div>
+        <div class="day-description">
+          Morning hike, then head to Vegas with a stop at Mojave National Preserve or Red Rock Canyon along the way. New moon tonight — incredible stars for one last night under the desert sky.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-drive">Drive Day</span>
+          <span class="highlight-tag tag-scenic">Red Rock Canyon</span>
+          <span class="highlight-tag tag-stars">New Moon</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Paris Las Vegas
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 9 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 9</span>
+          <span class="day-date">Fri, March 20</span>
+        </div>
+        <div class="day-location">Vegas Area</div>
+        <div class="day-description">
+          Flex day — Red Rock Canyon, Valley of Fire State Park, or just hang in Vegas. You've earned it after a week of hiking.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-flex">Flex Day</span>
+          <span class="highlight-tag tag-scenic">Valley of Fire</span>
+        </div>
+        <div class="day-lodging">
+          <svg class="lodging-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4v4H6zM14 11h4v4h-4z"/><path d="M9 3l3-1 3 1v4H9z"/></svg>
+          Paris Las Vegas
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 10 -->
+    <div class="day-card">
+      <div class="day-dot"><div class="day-dot-inner"></div></div>
+      <div class="day-inner">
+        <div class="day-header">
+          <span class="day-number">Day 10</span>
+          <span class="day-date">Sat, March 21</span>
+        </div>
+        <div class="day-location">Fly Home ✈️</div>
+        <div class="day-description">
+          Early morning flight back to St. Louis. Home by lunch with a head full of memories.
+        </div>
+        <div class="day-highlights">
+          <span class="highlight-tag tag-drive">Travel Day</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== LODGING ===== -->
+<section class="lodging-section">
+  <div class="section-label">Where You're Staying</div>
+  <div class="section-title">Lodging</div>
+  <div class="lodging-grid">
+    <div class="lodging-card">
+      <div class="lodging-dates">Mar 12 – 13</div>
+      <div class="lodging-name">El Portal Motel</div>
+      <div class="lodging-location">Beatty, NV (Death Valley gateway)</div>
+      <div class="lodging-nights">2 nights</div>
+    </div>
+    <div class="lodging-card">
+      <div class="lodging-dates">Mar 14</div>
+      <div class="lodging-name">Best Western</div>
+      <div class="lodging-location">Lone Pine, CA</div>
+      <div class="lodging-nights">1 night</div>
+    </div>
+    <div class="lodging-card">
+      <div class="lodging-dates">Mar 15 – 16</div>
+      <div class="lodging-name">Wuksachi Lodge</div>
+      <div class="lodging-location">Sequoia National Park</div>
+      <div class="lodging-nights">2 nights</div>
+    </div>
+    <div class="lodging-card">
+      <div class="lodging-dates">Mar 17 – 18</div>
+      <div class="lodging-name">Mojave Sands</div>
+      <div class="lodging-location">Joshua Tree, CA</div>
+      <div class="lodging-nights">2 nights</div>
+    </div>
+    <div class="lodging-card">
+      <div class="lodging-dates">Mar 19 – 20</div>
+      <div class="lodging-name">Paris Las Vegas</div>
+      <div class="lodging-location">Las Vegas, NV</div>
+      <div class="lodging-nights">2 nights</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-emoji">🏜️ 🌲 🌵 🎰</div>
+  <p>Roman & Todd's Big Adventure</p>
+  <span>March 2026</span>
+</footer>
+
+<script>
+  // Generate stars
+  const starsEl = document.getElementById('stars');
+  for (let i = 0; i < 80; i++) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.top = Math.random() * 70 + '%';
+    star.style.animationDelay = Math.random() * 3 + 's';
+    star.style.animationDuration = (2 + Math.random() * 3) + 's';
+    const size = Math.random() * 2 + 1;
+    star.style.width = size + 'px';
+    star.style.height = size + 'px';
+    starsEl.appendChild(star);
+  }
+</script>
+
+</body>
+</html>
